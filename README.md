@@ -1,3 +1,11 @@
+# 图片优化 · journal · 2026-12-24
+
+目录与第一篇使用 assets/web-26/ 网页图。保留原始 PNG、双联画和 MP3。标识按 3–4 倍显示尺寸提供透明 WebP，页脚延迟加载，封面从 1254px 缩至 900px。线上根路径与仓库目录结构不同，发布单篇到根目录时需同时复制 assets/web-26/ 并沿用相对路径调整。
+
+- 功能分支 `feature/journal-webp-20261224`，回滚点 [rollback/2026-12-24-before-journal-webp](https://github.com/Sophie-su-81/Creative-Journal/tree/rollback/2026-12-24-before-journal-webp)（20c28a5fb55665826b27ad2081b6385cd07e20ef）。原文件保留在原路径，WebP 独立命名。回滚请反向提交本次改动并核验图片、缓存和分享，不强推。
+
+---
+
 # 雅歌 · 创作手记
 
 [第 01 篇 · 千年一瞬 × 一眼万年](stories/001-yiyan-wannian/index.html)
