@@ -1,3 +1,10 @@
+## 2026-12-24 · CIS 1.5 §7.6 分享图整改
+
+通用横图恢复已确认 V3 原件，方图按规范网址一次分配固定值；未经创始人确认的自制专图不作为链接卡片。保留正文、功能、数据库和 API。通用横图 https://home.dailylight.space/media/share-v3.jpg。
+- https://journal.dailylight.space/ → https://home.dailylight.space/media/wechat-B-clay.png
+
+网页自带 OG 与 image_src 可供平台读取，不宣称微信真机显示验收。后续发版保持已确认分配，专题专图须预览确认。
+
 ## 2026-12-24 · 分享预览
 
 正式站 journal.dailylight.space 目前直接发布单篇故事作为根入口（不是目录页）。2026-12-24 的 Worker 版本 `6755fa2a-78c3-4518-b311-c9fd42320d6c` 复用完整原资产包、仅首页注入分享元数据并提供两张新图，原音频与目录、脚本、字体资产不重新上传或修改。上一版本 `b9477cf8-dc31-4111-9d39-aa5103d9d990`。以后重新打包时，保留现有入口和所有资产，把源 HTML 的分享元数据及两张 JPG 放到网站根路径；不得只上传 HTML 或丢失音频。
