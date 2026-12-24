@@ -1,5 +1,7 @@
 ## 2026-12-24 · CIS 1.5 §7.6 分享图整改
 
+正式 Worker `1be1039b-d76b-404b-b4b5-b2593ecdeedf`，保留整个原静态资产包，仅更新首页分享元数据，音乐文件未改动。
+
 通用横图恢复已确认 V3 原件，方图按规范网址一次分配固定值；未经创始人确认的自制专图不作为链接卡片。保留正文、功能、数据库和 API。通用横图 https://home.dailylight.space/media/share-v3.jpg。
 - https://journal.dailylight.space/ → https://home.dailylight.space/media/wechat-B-clay.png
 
