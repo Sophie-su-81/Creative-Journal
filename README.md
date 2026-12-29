@@ -55,3 +55,9 @@
 - 每次发版验证目录根页、数字独立网址、旧网址跳转、音频 Range、图像、canonical/og:url，并确认未修改过往正文及原始音频。正式链接必须在实际 Cloudflare 部署成功并 HTTP 验收后才宣称生效。
 
 - Cloudflare 正式 Worker：`journal-dailylight`，现有路由 `journal.dailylight.space/*`。使用仓库 `worker.mjs` 与构建产物完整静态资产；旧入口定向跳转，旧资源继续可访问。部署前取当前版本作为回滚点，禁止变更 DNS 或其他 Worker。
+
+### 2026-12-30 发布验收
+
+- 正式 Worker v7 `530ca6a1-0370-4278-b905-834df3402c9a` 已于上海时间 00:52 发布，100% 流量；回滚版本 `0cc07369-253e-419c-b3fd-d6700733a077`。代码 PR #7 / main `33c86f98108d5634cbaeec31c9c51ec77e5ff225`。
+- 根目录、`/stories/001`、`/stories/002` 均 HTTP 200；两条历史独立入口 301 至数字网址，尾斜杠 307 至无尾斜杠。所有新配图及共用资产均返回 200 并逐字节匹配；新版音频完整 GET 与已确认的原转码 Git blob 一致。当前测试通道 Range 请求返回完整 200，未确认 206；保留 001 播放器已有完整音频 fallback，真机拖动待检查。
+- 图片生成记录 Markdown 仅供仓库协作，不作为正式公开网页。Cloudflare API 按既有 Worker 发布，凭据不写入源码。
