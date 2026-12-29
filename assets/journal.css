@@ -92,3 +92,10 @@ thead th:nth-child(3){background:var(--dawn)}
  .after>p,.after>h2,.after>small{margin-inline:3vw}
  .seal br{display:none}
 }
+
+/* Confirmed horizontal Chinese + NATURE & ART wordmark. */
+header img.journal-header-logo{width:240px;height:auto;max-width:100%;flex:none}
+header{gap:12px}
+header a:first-child{flex:0 0 240px}
+header .back{text-align:right;min-width:0}
+@media(max-width:380px){header{width:94%;gap:8px}header .back{font-size:12px;line-height:1.45;white-space:normal}}
