@@ -14,3 +14,16 @@
 .journal02 .end{background:linear-gradient(#f6f3ed,#E7DCB9);font-family:Journal02,serif;line-height:1.85}
 .archive02 .cover{height:auto}
 @media(max-width:740px){.journal02 article{font-size:16.5px}.journal02 h1,.archive02 h1{font-size:clamp(39px,10.4vw,64px)}.journal02 .deck{line-height:1.65}}
+
+/* CIS 5.1–5.3: photographic memory interpretations, not documentary photographs. */
+.journal-cover{grid-column:7/-1;margin:0;min-width:0;align-self:start}
+.journal-cover .cover{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.journal-cover figcaption,.story-plate figcaption{font:400 13px/1.6 Journal02,"Noto Serif CJK SC",serif;color:#665f55;letter-spacing:.04em;margin:9px 0 0}
+.story-plate figcaption span,.journal-cover figcaption span{color:#85837C;font-size:12px}
+.story-plate{margin:2.8em 0 3em}
+.story-plate.wide{width:min(88vw,1000px);position:relative;left:50%;transform:translateX(-50%)}
+.story-plate.inset{width:100%;max-width:660px}
+.story-plate img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.archive02 .cover{aspect-ratio:1;object-fit:cover}
+@media(max-width:1050px){.journal-cover{grid-column:5/-1}}
+@media(max-width:740px){.journal-cover{grid-column:1/-1}.story-plate.wide,.story-plate.inset{width:100%;max-width:none;position:static;transform:none}.story-plate{margin:2em 0 2.4em}.journal-cover figcaption,.story-plate figcaption{font-size:12px}.story-plate figcaption span,.journal-cover figcaption span{font-size:11px}}
