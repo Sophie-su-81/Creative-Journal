@@ -1,0 +1,16 @@
+/* Journal 02 only: retain the established Journal layout and give the selected theme a restrained paper/night palette. */
+.journal02,.archive02{--night:#253a40;--gold:#8d603c}
+.journal02 article{font:500 18px/1.85 "Journal02","Noto Serif CJK SC","Songti SC",serif}
+@font-face{font-family:Journal02;src:url(journal02-serif.woff) format("woff");font-weight:400;font-display:swap}
+.journal02,.archive02{font-family:Journal02,"Noto Serif CJK SC","Songti SC",serif}
+.journal02 h1,.archive02 h1{font-size:clamp(36px,5vw,82px);letter-spacing:.035em;font-weight:500;overflow-wrap:anywhere}
+.journal02 h1 span,.archive02 h1 span{margin-left:0}
+.journal02 h2{font-weight:500}
+.journal02 .date{font-family:Voice,sans-serif;font-style:italic;color:#665d53;font-size:14px}
+.listening{border-top:1px solid var(--rule);padding-top:16px}
+.listening label{display:block;font-size:14px;margin-bottom:8px;color:#554e45}
+.listening audio{display:block;width:100%;max-width:100%}
+.journal02 .letter blockquote{border-left:0;color:#253a40}
+.journal02 .end{background:linear-gradient(#f6f3ed,#E7DCB9);font-family:Journal02,serif;line-height:1.85}
+.archive02 .cover{height:auto}
+@media(max-width:740px){.journal02 article{font-size:16.5px}.journal02 h1,.archive02 h1{font-size:clamp(39px,10.4vw,64px)}.journal02 .deck{line-height:1.65}}
