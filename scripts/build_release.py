@@ -14,10 +14,10 @@ if out.exists() and any(out.iterdir()):
 out.mkdir(parents=True, exist_ok=True)
 for name in ('assets', 'stories'):
     shutil.copytree(root / name, out / name, dirs_exist_ok=True)
-for name in ('index.html','favicon.ico','favicon-owi-v1.png','share-preview-v1.jpg','share-square-v1.jpg'):
+for name in ('index.html','favicon.ico','favicon-owi-v1.png','share-preview-v1.jpg','share-square-v1.jpg','_redirects'):
     shutil.copy2(root / name, out / name)
 # Keep previous production asset URLs functioning for old cached story HTML.
-old = root / 'stories/001-yiyan-wannian'
+old = root / 'stories/001'
 shutil.copytree(old / 'audio', out / 'audio', dirs_exist_ok=True)
 shutil.copy2(old / 'alley.webp', out / 'alley.webp')
 print(f'Release prepared: {out}')
