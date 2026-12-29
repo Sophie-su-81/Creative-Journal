@@ -15,14 +15,14 @@
 
 # 雅歌 · 创作手记
 
-[第 01 篇 · 千年一瞬 × 一眼万年](stories/001-yiyan-wannian/index.html)
+[第 01 篇 · 千年一瞬 × 一眼万年](stories/001/index.html)
 
-静态网站。根目录 index.html 是手记目录，单篇入口为 stories/001-yiyan-wannian/index.html。保留目录层级即可放在站点根目录或任意子路径，无需构建。可用 python3 -m http.server 8000 在仓库根目录预览。未配置域名及自动部署。
+静态网站。根目录 index.html 是手记目录，单篇入口为 stories/001/index.html。保留目录层级即可放在站点根目录或任意子路径，无需构建。可用 python3 -m http.server 8000 在仓库根目录预览。未配置域名及自动部署。
 
 - assets/ 包含原版纵向标识、字体、播放器与样式。中文为 Noto Serif CJK SC 本篇字集，英文为 Source Sans 3 Italic。新增文字时请扩充子集，字体许可见 OFL.txt。
 - alley.webp 为 AI 创作的双联画。两首 MP3 仅改文件名。qian.mp3 是《千年一瞬》，yi.mp3 是《一眼万年》。版权归各自权利人所有。
 - 歌词按钮的 data-i 为曲序（从 0 开始），data-t 是从原录音起算的秒数。点击从该处继续播放，切换时自动暂停上一首。托管应支持 audio/mpeg 和 HTTP Range 请求，便于移动端跳转。
-- 新篇另建 stories/编号-短名/，复用 assets/，在目录页增加链接。
+- 新篇目录为 `stories/NNN/index.html`，复用 `assets/`，在目录页增加链接。详见下方固定命名规则。
 
 ## 2026-12-21 · 第 01 篇修订
 
@@ -34,9 +34,9 @@
 
 ## 2026-12-29 · 创作手记 02《原来我们彼此需要》
 
-- 新篇 `stories/002-bici-xuyao/index.html`，预定正式地址 `https://journal.dailylight.space/stories/002-bici-xuyao/`。根目录恢复为手记目录（第 02 篇在前，第 01 篇在后）。
+- 新篇 `stories/002/index.html`，预定正式地址 `https://journal.dailylight.space/stories/002`。根目录恢复为手记目录（第 02 篇在前，第 01 篇在后）。
 - 本篇来自创始人对北辰青年六年、YESGO 八期、上海封城时伙伴线上陪伴、六城院长及广州总部相聚的回忆。六点光为抽象原创插画，不是真实活动照片。
-- 本篇试听为创始人于 2026-12-30 确认的《原来我们彼此需要 YESGO纪念版.wav》直转 320 kbps MP3（`stories/002-bici-xuyao/audio/bici-yesgo.mp3`，4 分 20 秒、10.4 MB）；不额外调音、调速或混音。保留手动播放、原生音频进度控件。
+- 本篇试听为创始人于 2026-12-30 确认的《原来我们彼此需要 YESGO纪念版.wav》直转 320 kbps MP3（`stories/002/audio/bici-yesgo.mp3`，4 分 20 秒、10.4 MB）；不额外调音、调速或混音。保留手动播放、原生音频进度控件。
 - 新篇单独 CSS、Noto Serif CJK SC 中文字符子集（WOFF，许可见 assets/OFL.txt），保留第 01 篇正文字体、播放器、原图和原音频，不合并历史 PR #2。页脚仍使用原矿物艺术 PNG。分享图沿用原站已确认通用模板。
 - 发布准备：`python3 scripts/build_release.py /tmp/journal-release-02`。输出保留旧根目录音频和插画路径作为兼容文件；目录根页和两个独立手记目录均包含完整本地资源。旧正式站曾直接送出 01 故事，故上线前必须核对现有 Worker 资产、部署版本和回滚点，使用已有 Worker 更新静态资产而不是创建另一服务。请勿仅上传 HTML；不修改 DNS、其他 Worker 或数据。发布后核验根目录、两篇深链接、音频 Range、手机阅读和原站缓存。
 - GitHub 提交不等于 Cloudflare 正式域名已更新；实际通过 API 发布并通过 HTTP 验证后才标记上线。
@@ -44,4 +44,14 @@
 ## 创作手记 02 · 影像评审版
 
 - 根据创始人 2026-12-30（上海时间）的反馈，将抽象占位图替换为五幅符合 CIS V1.5 §5.1–5.3 的 AI 诗意艺术影像，正文 **逐字保留**，01 篇不变。影像均为 AI 艺术意象，非历史现场；按创始人确认移除各图下可见图注，保留替代文字和影像来源记录。
-- 封面、深夜、封城窗灯、六城茶桌、未来一起唱歌为独立图位；两档 WebP/响应式、正文懒加载。原抽象 SVG 保留不再引用，旧版可回滚。生成指令见 stories/002-bici-xuyao/images/README.md。
+- 封面、深夜、封城窗灯、六城茶桌、未来一起唱歌为独立图位；两档 WebP/响应式、正文懒加载。原抽象 SVG 保留不再引用，旧版可回滚。生成指令见 stories/002/images/README.md。
+
+## 固定网址命名规则（2026-12-30 创始人确认）
+
+- 正式独立网址：`https://journal.dailylight.space/stories/NNN`，只使用三位十进制数字，从 001 开始，按新增顺序递增，不含歌名、拼音、日期或其他 slug；已分配编号永不因标题修订而改变，也不重用。
+- 001：千年一瞬 × 一眼万年；002：原来我们彼此需要；下一篇是 003，以此类推。
+- 源文件：`stories/NNN/index.html`；该篇独立音频与图片放在同目录下的 `audio/` 与 `images/`（既有 001 封面保留在原层级）。目录页链接、canonical 和 og:url 一律指向无尾斜杠的 `/stories/NNN`。因为无尾斜杠 URL 会改变相对路径解析， HTML 的跨页链接和媒体、CSS、JS 资源均使用从根路径开始的 URL。
+- 发布时 Worker 静态资产配置 `html_handling: drop-trailing-slash`，以无尾斜杠地址为正式入口；旧命名 `001-yiyan-wannian`、`002-bici-xuyao` 只保留向数字网址的 301 兼容跳转（`_redirects`），以及旧 HTML 的资源路径兼容；原来的站点根目录音频和封面亦保留。新篇不要再建立歌名 slug。
+- 每次发版验证目录根页、数字独立网址、旧网址跳转、音频 Range、图像、canonical/og:url，并确认未修改过往正文及原始音频。正式链接必须在实际 Cloudflare 部署成功并 HTTP 验收后才宣称生效。
+
+- Cloudflare 正式 Worker：`journal-dailylight`，现有路由 `journal.dailylight.space/*`。使用仓库 `worker.mjs` 与构建产物完整静态资产；旧入口定向跳转，旧资源继续可访问。部署前取当前版本作为回滚点，禁止变更 DNS 或其他 Worker。
