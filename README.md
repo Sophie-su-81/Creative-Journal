@@ -1,3 +1,5 @@
+> 2026-12-30 · [雅歌网页字体 YAGE-WEB-FONT-001](AGENTS.md) · 交接必读。新增文字使用分包字库，中文中的英文和数字按 Source Sans 3 独立取字重。详见[共享规范](https://github.com/Sophie-su-81/SKILL-ai-ecosystem/blob/main/knowledge/YAGE-WEB-FONT-001.md)。本次仅同步文档和审核要求。
+
 ## 2026-12-24 · CIS 1.5 §7.6 分享图整改
 
 正式 Worker `1be1039b-d76b-404b-b4b5-b2593ecdeedf`，保留整个原静态资产包，仅更新首页分享元数据，音乐文件未改动。
